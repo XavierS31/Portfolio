@@ -152,6 +152,64 @@ export const projects = [
       'Implemented RESTful APIs for data retrieving of local UCF places from YELP API to stored them in an SQLite database.',
     ],
   },
+  {
+    title: 'ODDYSSEY',
+    category: ['AI & SYSTEMS', 'FULL STACK'],
+    purpose: 'SHELLHACKS 2026 · 2ND PLACE, WAYMO TRACK',
+    date: 'SEPTEMBER 2026',
+    types: ['PYTHON', 'FASTAPI', 'PYDANTIC', 'NEXT.JS', 'TYPESCRIPT', 'MAPBOX GL'],
+    color: 'bg-cyan-400',
+    pictures: [
+      {
+        src: projectAssets['./assets/Projects/Oddyssey/market-rankings.jpg'],
+        alt: 'ODDyssey ranks candidate metro areas alongside an interactive U.S. map',
+      },
+      {
+        src: projectAssets['./assets/Projects/Oddyssey/fleet-playback.jpg'],
+        alt: 'Three-dimensional map of Providence showing simulated vehicles and routes',
+      },
+      {
+        src: projectAssets['./assets/Projects/Oddyssey/fleet-metrics.jpg'],
+        alt: 'Fleet simulation dashboard showing completed trips, wait times, and charging metrics',
+      },
+    ],
+    githubUrl: 'https://github.com/SimonOcampo/ShellHacks2026',
+    liveUrl: 'https://odd-scout-web.vercel.app/',
+    details: [
+      'Built a tool with Simón Ocampo Millán and Carlos Rincon during a 36-hour hackathon to compare 20 U.S. metro areas for autonomous EV fleet expansion.',
+      'Helped normalize 15 measures from public Census, NOAA, and Department of Energy datasets into an adjustable ranking model that shows the evidence behind each score.',
+      'Built 3D Mapbox playback for a reproducible seven-day fleet simulation in Providence. The dashboard shows vehicle movement and reports metrics such as completed rides, wait times, utilization, and charging.',
+    ],
+  },
+  {
+    title: 'LENNY ROASTS',
+    category: ['AI & SYSTEMS', 'FULL STACK'],
+    purpose: 'KNIGHT HACKS IX · HACKATHON JUDGING SIMULATOR',
+    date: 'OCTOBER 2026',
+    types: ['REACT', 'TYPESCRIPT', 'THREE.JS', 'PYTHON', 'FASTAPI', 'QWEN3', 'NEON'],
+    color: 'bg-amber-400',
+    pictures: [
+      {
+        src: projectAssets['./assets/Projects/LennyRoasts/campus.jpg'],
+        alt: 'Project pitch form beside a 3D recreation of the UCF Engineering buildings',
+      },
+      {
+        src: projectAssets['./assets/Projects/LennyRoasts/atrium.jpg'],
+        alt: 'UCF Engineering atrium with animated competitors and judging report panels',
+      },
+      {
+        src: projectAssets['./assets/Projects/LennyRoasts/awards.jpg'],
+        alt: 'Lenny hosts a simulated award ceremony in the Cape Ballroom',
+      },
+    ],
+    githubUrl: 'https://github.com/XavierS31/LennyRoasts',
+    liveUrl: 'https://devpost.com/software/lenny-roasts',
+    details: [
+      'Built a hackathon practice tool where participants submit a written pitch, choose sponsor tracks, and get rubric scores and concrete suggestions before their demo.',
+      'Developed the interactive 3D UCF campus in React, TypeScript, and Three.js, including sponsor classrooms, animated competitors in the Engineering atrium, and simulated award ceremonies.',
+      'The FastAPI backend runs three validated Qwen3-32B evaluations per category and compares the resulting scores against a fixed field of 106 practice projects stored in Neon.',
+    ],
+  },
 ]
 
 
