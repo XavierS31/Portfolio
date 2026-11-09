@@ -3,7 +3,6 @@ import headshot from './assets/headshot.png'
 import umbreon from './assets/umbreon-clean-v2.png'
 import charizard from './assets/charizard.png'
 import greninja from './assets/greninja.png' // clean-v3
-import pokeballs from './assets/pokeballs.jpg'
 import badges from './assets/badges.jpg'
 import CoursePokedex from './CoursePokedex'
 import { courseCatalog } from './portfolioEntries'
@@ -190,7 +189,7 @@ function PixelSkyline() {
 }
 
 function App() {
-  return <main className="city-main min-h-screen overflow-x-hidden text-slate-900"><PixelSkyline /><div className="site-content relative z-10"><header className="border-b-4 border-slate-900 bg-slate-50"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 font-pixel text-[16px] sm:px-6 lg:px-8"><div className="flex items-center gap-2"><span className="border-2 border-slate-900 bg-purple-300 px-2 py-1.5">Xavier's Portfolio</span><img className="h-10 w-36 object-contain" src={pokeballs} alt="PokÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â© Balls" /></div><span>LVL 2027 <i className="mx-2 not-italic text-amber-500">|</i> ORLANDO, FL</span></div></header><TrainerCard /><Profile /><CoursePokedex /><PokedexCard /><MoveSet /><Footer /></div></main>
+  return <main className="city-main min-h-screen overflow-x-hidden text-slate-900"><PixelSkyline /><div className="site-content relative z-10"><header className="border-b-4 border-slate-900 bg-slate-50"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 font-pixel text-[16px] sm:px-6 lg:px-8"><div className="flex items-center gap-2"><span className="border-2 border-slate-900 bg-purple-300 px-2 py-1.5">Xavier's Portfolio</span><img className="h-10 w-10 shrink-0 [image-rendering:pixelated]" src={`${import.meta.env.BASE_URL}favicon.png`} alt="" width="40" height="40" /></div><span>LVL 2027 <i className="mx-2 not-italic text-amber-500">|</i> ORLANDO, FL</span></div></header><TrainerCard /><Profile /><CoursePokedex /><PokedexCard /><MoveSet /><Footer /></div></main>
 }
 
 export default App
