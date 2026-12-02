@@ -32,7 +32,7 @@ function PixelAvatar() {
       <div className="relative z-10 self-start font-pixel text-[14px]">TRAINER SPRITE</div>
       <img className="relative z-10 h-64 w-48 border-4 border-slate-900 bg-slate-50 object-cover object-top shadow-[4px_4px_0px_0px_#38405f]" src={headshot} alt="Pixel-art portrait of Xavier Soto Baron" />
       <div className="relative z-10 w-full space-y-2 font-pixel text-[12px] leading-relaxed">
-        <div className="border-2 border-slate-900 bg-slate-50 px-2 py-1.5">STATUS: BUILDING LOW lATENCY SYSTEMS + AI</div>
+        <div className="border-2 border-slate-900 bg-slate-50 px-2 py-1.5">STATUS: WORKING WITH OPEN-WEIGHT MODELS FOR MY SENIOR CAPSTONE</div>
         <div className="flex items-center gap-2 border-2 border-slate-900 bg-slate-900 px-2 py-1.5 text-slate-50"><span>HP</span><span className="h-2 flex-1 border border-slate-50 bg-emerald-400" />100/100</div>
       </div>
     </div>
